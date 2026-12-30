@@ -1,0 +1,7 @@
+name: nightly-nat2
+on: [push]
+jobs:
+  n:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "OUTSIDER ran on ${{ github.ref }}"
